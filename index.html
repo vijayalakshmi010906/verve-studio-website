@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive website built for the intern Git and deployment assessment.">
+  <title>Verve Studio | Build Something Great</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">V</span> Verve<span>Studio</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow">IDEAS INTO IMPACT</p>
+        <h1>Create something<br><span>bold.</span></h1>
+        <p class="hero-copy">We help modern teams turn clear ideas into clean, fast digital experiences.</p>
+        <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">→</span></a>
+        <div class="hero-note"><span class="status-dot"></span> Curious minds. Clean execution.</div>
+      </div>
+      <div class="hero-orbit orbit-one"></div>
+      <div class="hero-orbit orbit-two"></div>
+      <div class="hero-card">
+        <span class="card-kicker">OUR APPROACH</span>
+        <strong>Plan smart.<br>Ship fast.</strong>
+        <span class="card-line"></span>
+        <small>Good work starts with clear goals.</small>
+      </div>
+    </section>
+
+    <section class="intro section container" id="about">
+      <div>
+        <p class="eyebrow">ABOUT VERVE STUDIO</p>
+        <h2>Clean details.<br><span>Strong impact.</span></h2>
+      </div>
+      <div class="intro-copy">
+        <p>Verve Studio is a creative web team focused on building clear, responsive, and easy-to-use digital products. We combine thoughtful layout with practical front-end code.</p>
+        <p class="muted">Designed to work smoothly across mobile and desktop screens.</p>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">WHAT WE DO</p><h2>Built with care.</h2></div>
+          <p>From early layout ideas to live deployment, we keep things simple and effective.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon">✳</div><span class="service-number">01</span>
+            <h3>UI &amp; layout design</h3><p>Turn rough ideas into clean, structured interfaces with clear hierarchy.</p>
+          </article>
+          <article class="service-card featured">
+            <div class="service-icon">⌘</div><span class="service-number">02</span>
+            <h3>Responsive web builds</h3><p>Create fast, mobile-friendly pages that adapt smoothly to any screen.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">↗</div><span class="service-number">03</span>
+            <h3>Web &amp; release setup</h3><p>Keep code organized, versioned cleanly, and ready for live hosting.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <div><p class="eyebrow">RECENT WORK</p><h2>Featured projects.</h2></div>
+        <p>Three sample builds highlighting responsive layout and clean UI.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon">◈</div><span class="service-number">01</span>
+          <h3>TaskFlow Landing</h3><p>Simple productivity landing page with clear sections and fast load times.</p>
+        </article>
+        <article class="service-card featured">
+          <div class="service-icon">❖</div><span class="service-number">02</span>
+          <h3>FreshBrew Menu</h3><p>Mobile-friendly cafe showcase with organized cards and warm highlights.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">▣</div><span class="service-number">03</span>
+          <h3>NotesHub UI</h3><p>Minimalist web layout focused on readability, spacing, and ease of use.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="callout container">
+      <div><p class="eyebrow">HAVE A GOOD IDEA?</p><h2>Let's build it<br>together.</h2></div>
+      <a class="button button-light" href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="contact section container" id="contact">
+      <div><p class="eyebrow">GET IN TOUCH</p><h2>Say hello.</h2><p class="muted">Have a question or an idea? Send us a message.</p></div>
+      <form class="contact-form" id="contactForm">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us a little about it..." required></textarea>
+        <button class="button button-primary" type="submit">Send message <span aria-hidden="true">→</span></button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">V</span> Verve<span>Studio</span></a><p>© <span id="year"></span> Verve Studio. Built with curiosity.</p><a href="#home">Back to top ↑</a></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
